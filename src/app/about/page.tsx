@@ -6,7 +6,7 @@ export default function AboutPage() {
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-semibold">About</h1>
         <nav className="text-sm text-muted-foreground space-x-4">
-          <Link href="/lab">Lab</Link>
+          <Link href="/">Lab</Link>
           <Link href="/runs">Runs</Link>
         </nav>
       </div>

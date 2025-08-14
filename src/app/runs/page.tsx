@@ -10,7 +10,7 @@ export default function RunsPage() {
       <div className="flex items-center justify-between">
         <h1 className="text-2xl font-semibold">Runs</h1>
         <nav className="text-sm text-muted-foreground space-x-4">
-          <Link href="/lab">Lab</Link>
+          <Link href="/">Lab</Link>
           <Link href="/about">About</Link>
         </nav>
       </div>
