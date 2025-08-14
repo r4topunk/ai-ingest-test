@@ -1,0 +1,7 @@
+---
+description: Follow this rules for adding new Shadcn components
+alwaysApply: true
+---
+
+- You should ALWAYS use Shadcn MCP to add new Shadcn components to the codebase
+- You should NEVER write Shadcn components manually
